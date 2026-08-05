@@ -1,0 +1,26 @@
+# Virtual Environment
+forecasting/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Environment Variables
+.env
+
+# Model files
+*.pkl
+*.joblib
+
+# Logs
+*.log
